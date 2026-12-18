@@ -4,7 +4,7 @@
 
 **Estudante de Engenharia de Software • Suporte e Implementação de Sistemas • Rondonópolis-MT**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo--campos)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-campos-dev/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_paulocampoos)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pamcampos05@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paulo-Campos-18)
@@ -61,7 +61,7 @@ Meu foco é **desenvolvimento e suporte a sistemas**: entender o problema do usu
 <div align="center">
 
 **Vamos conversar?**
-[LinkedIn](https://www.linkedin.com/in/paulo--campos) • [Instagram](https://www.instagram.com/_paulocampoos) • [pamcampos05@gmail.com](mailto:pamcampos05@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/paulo-campos-dev/) • [Instagram](https://www.instagram.com/_paulocampoos) • [pamcampos05@gmail.com](mailto:pamcampos05@gmail.com)
 
 Rondonópolis-MT, Brasil
 
